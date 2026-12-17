@@ -1,0 +1,28 @@
+{
+    "name": "Vzduch Dotek Back Unit",
+    "version": "2.0.23",
+    "slug": "vzduch_dotek_back",
+    "description": "Vzduch Dotek API - Back Unit",
+    "arch": ["amd64"],
+    "url": "https://github.com/ozczecho/vzduch-dotek",
+    "webui": "http://[HOST]:[PORT:5353]/api/aircons",
+    "startup": "application",
+    "boot": "auto",
+    "init": false,
+    "ports": {
+        "5353/tcp": 5354
+    },
+    "ports_description": {
+        "5353/tcp": "Web API - Back Unit"
+    },
+    "options": {
+        "airtouch_host": "192.168.1.161",
+        "airtouch_port": 8899,
+        "logLevel": "Information"
+    },
+    "schema": {
+        "airtouch_host": "str",
+        "airtouch_port": "int",
+        "logLevel": "str"
+    }
+}
